@@ -1,9 +1,13 @@
 pub const ACCESS_DENIED: &str = "Access denied";
-pub const INVALID_CREDENTIALS: &str = "Invalid email or password";
-
-pub const INVALID_EMAIL: &str = "Invalid email";
-pub const INVALID_EMAIL_VERIFICATION_CODE: &str = "Invalid email or code";
-
-pub const DATABASE_ERROR: &str = "Database error";
-
-pub const SUCCESS: &str = "Success";
+pub const NAME_OR_EMAIL_ALREADY_IN_USE: &str = "Name or email already in use";
+pub const EMAIL_VERIFIED: &str = "Email verified";
+pub const PREMIUM_REQUIRED_TO: &str = "You need Premium to ";
+pub const CANT_LOGIN: &str = "Invalid login, or unverified account";
+pub const INVALID_EMAIL: &str = "Invalid email, please try a different one";
+pub const PASSWORD_RESET_CODE_HAS_BEEN_SENT: &str = "A code has been sent to your email, please use it to reset your password";
+pub const CREATION_SUCCESSFUL: &str = "Welcome! Please check your email for the verification code";
+pub const PASSWORD_CHANGE_SUCCESSFUL: &str = "Your password has been changed, you can now login";
+pub const TEAM_CHANGE_SUCCESSFUL: &str = "You are now a member of ";
+pub const INVITATION_ACCEPTED: &str = "Invitation accepted!";
+pub const INVITATION_REJECTED: &str = "Invitation deleted!";
+pub const GOTTA_LEAVE_TEAM_FIRST: &str = "You have to leave your current team first";

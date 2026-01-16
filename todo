@@ -1,0 +1,16 @@
+- x Add 'creator' field to teams
+- x User creates team
+    - x Only if not in team already
+- x Add User roles
+- x Add User positions
+- x Create Invitations
+- x Let users leave team
+- x Let managers create invitations
+- x Let users accept invitations
+- x Let users reject invitations
+- x Let managers delete invitations
+- Create endpoint to get team squad
+- Create matches table
+- Add endpoints to
+    - Add match
+    - Update match

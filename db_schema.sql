@@ -1,22 +1,1 @@
-SELECT * FROM users;
-DROP TABLE users;
-DELETE FROM users;
-SELECT * FROM users WHERE email = 'mike@test.com' AND password = MD5('ddd') AND email_verification_code IS NULL;
-SELECT id FROM users WHERE id = 1 AND email_verification_code = 357655;
-INSERT INTO users(email, name, password, email_verification_code) VALUES('a@test.com', 'test', MD5('test'));
-SELECT id FROM users WHERE id = 1 AND email_verification_code = '26882';
-UPDATE users SET email_verification_code = null WHERE id = 1 AND email_verification_code = null;
-UPDATE users SET points = '6998999' WHERE id = 1;
-UPDATE users SET is_public = 'true' WHERE id = 1;
-UPDATE users SET name='test000',password='xxxxxx' WHERE id = 1;
-
-CREATE TABLE IF NOT EXISTS users (
-    id SERIAL PRIMARY KEY,
-    name VARCHAR(20) NOT NULL UNIQUE,
-    email VARCHAR(80) NOT NULL UNIQUE CHECK (email ~* '^[A-Za-z0-9._%-]+@[A-Za-z0-9.-]+[.][A-Za-z]+$'),
-    password VARCHAR(32) NOT NULL,
-    email_verification_code VARCHAR(6),
-    token VARCHAR(36),
-    points INTEGER DEFAULT 0
-);
-
+CREATE TABLE IF NOT EXISTS teams (    id SERIAL PRIMARY KEY,    name VARCHAR(20) UNIQUE NOT NULL,    creator INTEGER,    is_public BOOLEAN DEFAULT FALSE);CREATE TABLE IF NOT EXISTS users (    id SERIAL PRIMARY KEY,    email VARCHAR(90) UNIQUE NOT NULL,    name VARCHAR(20) UNIQUE NOT NULL,    password VARCHAR(64) NOT NULL,    team INTEGER REFERENCES teams(id),    role INTEGER DEFAULT 0,    position INTEGER DEFAULT 1,    email_verification_code VARCHAR(6),    token VARCHAR(36),    password_reset_code VARCHAR(6) DEFAULT NULL,    last_login_on TIMESTAMP,    created_on TIMESTAMP DEFAULT CURRENT_TIMESTAMP,    has_changed_name BOOLEAN NOT NULL DEFAULT false,    premium_ends_on TIMESTAMP,    height INTEGER DEFAULT 1,    skin INTEGER DEFAULT 0,    shoes INTEGER DEFAULT 0,    hair INTEGER DEFAULT 0,    hair_color INTEGER DEFAULT 0,    eyes_color INTEGER DEFAULT 0,    facial_hair INTEGER DEFAULT 0,    tattoos INTEGER DEFAULT 0,    goals INTEGER DEFAULT 0,    assists INTEGER DEFAULT 0,    matches INTEGER DEFAULT 0,    CONSTRAINT email_format_check CHECK (email ~* '^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'));CREATE TABLE IF NOT EXISTS invitations (    id SERIAL,    team_id INTEGER REFERENCES teams(id),    user_id INTEGER REFERENCES users(id),    PRIMARY KEY (team_id, user_id));CREATE TABLE IF NOT EXISTS user_history (    id SERIAL PRIMARY KEY,    user_id INTEGER REFERENCES users(id),    team_id INTEGER REFERENCES teams(id),    goals INTEGER DEFAULT 0,    assists INTEGER DEFAULT 0,    matches INTEGER DEFAULT 0,    joined_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,    left_date TIMESTAMP DEFAULT NULL);CREATE INDEX id_index_users ON users (id);CREATE INDEX id_index_teams ON teams (id);CREATE INDEX id_index_invitations ON invitations (id);
