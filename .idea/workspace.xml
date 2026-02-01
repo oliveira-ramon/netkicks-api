@@ -13,22 +13,20 @@
   <component name="ChangeListManager">
     <list default="true" id="7b6b5467-2792-4260-82ac-23f3b9701f03" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/data_source_mapping.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/netkicks-api-actix-postgres.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/25f7f79e-76ad-474d-96e2-a3cf2a477245.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/25f7f79e-76ad-474d-96e2-a3cf2a477245.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.toml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/db_schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/db_schema.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queries.sql" beforeDir="false" afterPath="$PROJECT_DIR$/queries.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/authentication.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/authentication.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/database.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/database.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/handlers.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/handlers.rs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/messages.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/models.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/queries.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/utils.rs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/models.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/models.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/redis.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/redis.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils.rs" beforeDir="false" afterPath="$PROJECT_DIR$/src/utils.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,10 +68,10 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.rust.reset.selective.auto.import": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "database.data.extractors.current.export.id": "Comma-separated (CSV)_id",
-    "database.data.extractors.current.id": "Comma-separated (CSV)_id",
+    "database.data.extractors.current.export.id": "CSV-Groovy.csv.groovy",
+    "database.data.extractors.current.id": "CSV-Groovy.csv.groovy",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "/home/admin-laptop/projects/netkicks-api-actix-postgres",
+    "last_opened_file_path": "/home/admin-laptop/projects/netkicks-server",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -83,7 +81,7 @@
     "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
     "org.rust.disableDetachedFileInspection/home/admin-laptop/projects/netkicks-api-actix-postgres/src/types.rs": "true",
     "org.rust.first.attach.projects": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
     "vue.rearranger.settings.migration": "true"
   },
   "keyToStringList": {
@@ -152,9 +150,9 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Cargo.Run netkicks-api-actix-postgres (1)" />
       <item itemvalue="Cargo.Run netkicks-api-actix-postgres" />
       <item itemvalue="Cargo.Test netkicks-api-actix-postgres" />
-      <item itemvalue="Cargo.Run netkicks-api-actix-postgres (1)" />
     </list>
     <recent_temporary>
       <list>
@@ -193,6 +191,23 @@
       <workItem from="1768395290939" duration="2113000" />
       <workItem from="1768418587239" duration="16880000" />
       <workItem from="1768491263427" duration="23670000" />
+      <workItem from="1768568371115" duration="30123000" />
+      <workItem from="1768661487206" duration="10583000" />
+      <workItem from="1768689169264" duration="4568000" />
+      <workItem from="1768746895092" duration="29950000" />
+      <workItem from="1768793426127" duration="1993000" />
+      <workItem from="1768843112911" duration="30997000" />
+      <workItem from="1768930195932" duration="26495000" />
+      <workItem from="1769007778432" duration="33283000" />
+      <workItem from="1769120287599" duration="8273000" />
+      <workItem from="1769188337697" duration="13537000" />
+      <workItem from="1769262561082" duration="857000" />
+      <workItem from="1769267030517" duration="1109000" />
+      <workItem from="1769276886130" duration="10764000" />
+      <workItem from="1769298502473" duration="1000" />
+      <workItem from="1769306952781" duration="1000" />
+      <workItem from="1769438652771" duration="7000" />
+      <workItem from="1769439040437" duration="15000" />
     </task>
     <servers />
   </component>
@@ -215,15 +230,25 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/src/database.rs</url>
-          <line>437</line>
-          <option name="timeStamp" value="97" />
+          <line>293</line>
+          <option name="timeStamp" value="30" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/src/database.rs</url>
-          <line>563</line>
-          <option name="timeStamp" value="175" />
+          <line>276</line>
+          <option name="timeStamp" value="37" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/src/handlers.rs</url>
+          <line>516</line>
+          <option name="timeStamp" value="97" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
+    <watches-manager>
+      <configuration name="CargoCommandRunConfiguration">
+        <watch expression="query" />
+      </configuration>
+    </watches-manager>
   </component>
 </project>

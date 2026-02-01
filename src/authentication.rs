@@ -1,4 +1,4 @@
-use crate::redis::USER_TOKEN;
+use crate::redis::CACHE_KEY_USER_TOKEN;
 use crate::{database, redis};
 use deadpool_redis::Pool;
 use std::option::Option;
@@ -12,14 +12,13 @@ pub async fn authorize(
 
     let mut stored_token = None;
     // 1. Is token stored on Redis? Does it match the request token?
-    let cache_key = format!("{}{}", USER_TOKEN, user_id_from_path);
+    let cache_key = format!("{}{}", CACHE_KEY_USER_TOKEN, user_id_from_path);
     if let Some(redis_stored_token) =  redis::get(&*cache_key, redis_pool).await {
-        let mut stored_token = Some(redis_stored_token);
+        let stored_token = Some(redis_stored_token);
         let does_match_request_token = stored_token.is_some() && header_token == stored_token.unwrap();
-        if (does_match_request_token) {
+        if does_match_request_token {
              return true
         }
-        else { stored_token = None; }
     }
 
     // 2. No, fetch it from the DB.
